@@ -121,6 +121,9 @@ The dataset was split using stratified sampling to maintain class balance.
 Stratified splitting was used so that each class had a similar distribution in training, validation, and testing sets.
 
 ---
+<img width="455" height="434" alt="image" src="https://github.com/user-attachments/assets/5e70a055-6a72-45f5-a529-f4badd6fc206" />
+ Comparison on Real Image
+<img width="766" height="363" alt="image" src="https://github.com/user-attachments/assets/2e134f13-f3c8-43b6-a479-fa7c38491862" />
 
 ## Folder Structure
 
